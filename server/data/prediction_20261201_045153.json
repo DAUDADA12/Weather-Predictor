@@ -1,0 +1,90 @@
+{
+  "generatedAt" : "2026-12-01T04:51:53.276695206+04:00[Indian/Mauritius]",
+  "source" : "open-meteo.com",
+  "location" : "Mauritius",
+  "latitude" : -20.351494,
+  "longitude" : 57.527637,
+  "k" : 5,
+  "liveFeatures" : {
+    "currentTemp" : 20.8,
+    "minTemp" : 20.0,
+    "maxTemp" : 28.0,
+    "windSpeed" : 16.0,
+    "windGust" : 36.0,
+    "windDirectionDeg" : 22.5,
+    "humidity" : 100.0,
+    "pressure" : 1013.3,
+    "precipitation" : 0.0,
+    "weatherCode" : "45",
+    "wmoDescription" : "Fog",
+    "day" : "Tue",
+    "date" : "Dec 1",
+    "month" : 12
+  },
+  "prediction" : {
+    "condition" : "Moderate showers with TS",
+    "probability" : "High",
+    "confidence" : 0.40170832422911135,
+    "conditionScores" : {
+      "Showery. Heavy with TS" : 0.5126381018224517,
+      "Afternoon localised showers W & SW" : 0.5738750716921179,
+      "Showery with TS" : 0.5136081753680384,
+      "Moderate showers with TS" : 1.0743623748310454
+    },
+    "probabilityScores" : {
+      "High" : 1.600121348882608,
+      "Medium" : 1.0743623748310454
+    }
+  },
+  "neighbors" : [ {
+    "distance" : 1.742538533998955,
+    "condition" : "Afternoon localised showers W & SW",
+    "probability" : "High",
+    "day" : "Wed",
+    "date" : "Oct 21",
+    "min" : "19°",
+    "max" : "29°",
+    "wind" : "NE20",
+    "seaCondition" : "moderate"
+  }, {
+    "distance" : 1.8615682869126404,
+    "condition" : "Moderate showers with TS",
+    "probability" : "Medium",
+    "day" : "Tue",
+    "date" : "Dec 19",
+    "min" : "20°",
+    "max" : "31°",
+    "wind" : "NE20",
+    "seaCondition" : "rough"
+  }, {
+    "distance" : 1.8615682869126404,
+    "condition" : "Moderate showers with TS",
+    "probability" : "Medium",
+    "day" : "Tue",
+    "date" : "Dec 19",
+    "min" : "20°",
+    "max" : "31°",
+    "wind" : "NE20",
+    "seaCondition" : "rough"
+  }, {
+    "distance" : 1.9470085063876774,
+    "condition" : "Showery with TS",
+    "probability" : "High",
+    "day" : "Tue",
+    "date" : "Dec 19",
+    "min" : "21°",
+    "max" : "31°",
+    "wind" : "NE15",
+    "seaCondition" : "moderate"
+  }, {
+    "distance" : 1.950692864628779,
+    "condition" : "Showery. Heavy with TS",
+    "probability" : "High",
+    "day" : "Tue",
+    "date" : "Dec 19",
+    "min" : "21°",
+    "max" : "32°",
+    "wind" : "NNE15",
+    "seaCondition" : "moderate"
+  } ]
+}
