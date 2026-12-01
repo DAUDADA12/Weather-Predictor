@@ -1,3 +1,5 @@
+<img width="1920" height="858" alt="image" src="https://github.com/user-attachments/assets/6886ec00-e941-47dc-9547-d5b71c5d1756" />
+
 # Weather Predictor
 
 A full-stack weather prediction system for Mauritius:
