@@ -25,8 +25,12 @@ public class WeatherServer {
 
     public static void main(String[] args) throws Exception {
         int port = 8080;
-        String trainDataDir = new File("../weather-knn/data").exists() ? "../weather-knn/data" : "data";
+        String trainDataDir = "data";
+        if (new File("../weather-knn/data").exists()) trainDataDir = "../weather-knn/data";
+        else if (new File("weather-knn/data").exists()) trainDataDir = "weather-knn/data";
         String outDirPath = "data";
+        if (new File("server/data").exists()) outDirPath = "server/data";
+        else if (new File("../server/data").exists()) outDirPath = "../server/data";
         int k = 5;
         double lat = -20.3484;
         double lon = 57.5522;

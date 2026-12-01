@@ -129,6 +129,12 @@ npm run build        # production build -> dist/
 ```
 > Do not run `npm audit fix --force` (upgrades Vite to an incompatible major version).
 
+## Build everything (Java)
+From the project root (builds weather-knn then server in order):
+```bash
+mvn package
+```
+
 ## Launch everything
 ```bash
 ./start_all.sh
